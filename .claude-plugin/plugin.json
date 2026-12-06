@@ -1,0 +1,10 @@
+{
+  "name": "hold-my-beer",
+  "version": "0.1.0",
+  "description": "Agent skills for the forward deployed engineer who does it all: discovery, architecture, evals, security, cost, deployment, handover and field feedback.",
+  "author": { "name": "Ankit Kapur" },
+  "homepage": "https://github.com/YOUR_GITHUB_USER/hold-my-beer",
+  "repository": "https://github.com/YOUR_GITHUB_USER/hold-my-beer",
+  "license": "MIT",
+  "keywords": ["forward-deployed-engineering", "agent-skills", "evals", "solution-architecture", "enterprise-ai"]
+}

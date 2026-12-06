@@ -1,0 +1,17 @@
+{
+  "name": "hold-my-beer",
+  "owner": { "name": "Ankit Kapur" },
+  "metadata": {
+    "description": "The forward deployed engineer who does it all, as agent skills."
+  },
+  "plugins": [
+    {
+      "name": "hold-my-beer",
+      "source": "./",
+      "description": "Discovery, architecture, eval contracts, threat models, cost models, deployment runbooks, customer handover and field feedback for AI deployments.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["forward-deployed-engineering", "agent-skills", "evals"]
+    }
+  ]
+}

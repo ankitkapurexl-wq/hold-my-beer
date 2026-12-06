@@ -1,0 +1,262 @@
+{
+ "engagement-kickoff": {
+  "should": [
+   "Start a new engagement for a claims-triage pilot",
+   "We just signed a new customer for an AI assistant, set things up",
+   "I'm back on the logistics project after two weeks, where are we?",
+   "What should I do next on this customer deployment?",
+   "Open an engagement file for the HR chatbot work",
+   "Kick off the discovery for our new bank client",
+   "Resume the support-assistant engagement",
+   "Set up the shared state for this customer project",
+   "Create ENGAGEMENT.md for this repo",
+   "I'm not sure what the next step is on this AI rollout"
+  ],
+  "should_not": [
+   "Fix the failing unit test in parser.py",
+   "Write a haiku about winter",
+   "Explain how transformers work",
+   "Rename this variable across the file",
+   "What's the weather in Bengaluru?",
+   "Summarise this PDF for me",
+   "Write a SQL query for monthly revenue",
+   "Review my pull request",
+   "Translate this paragraph into Hindi",
+   "Draft a birthday message for my colleague"
+  ]
+ },
+ "discovery-interview": {
+  "should": [
+   "Help me run discovery with the customer's support team",
+   "Prepare questions for tomorrow's discovery workshop",
+   "The client wants AI for invoice processing, figure out the requirements",
+   "We don't have success metrics for this project yet",
+   "Interview me as if I'm the operations manager",
+   "Is AI even the right tool for this use case?",
+   "What should I ask the stakeholders before designing anything?",
+   "Help me find the baseline numbers for their current process",
+   "Plan a discovery session for a contract-review assistant",
+   "The customer can't agree on what success looks like"
+  ],
+  "should_not": [
+   "Write the deployment runbook",
+   "Calculate the monthly token cost",
+   "Implement the retrieval endpoint",
+   "Generate a threat model",
+   "Refactor this class",
+   "Write release notes",
+   "Format this JSON",
+   "Create a Gantt chart",
+   "Explain gradient descent",
+   "Hand over the system to the customer"
+  ]
+ },
+ "solution-architecture": {
+  "should": [
+   "Write the architecture doc for the support assistant",
+   "Should we use RAG, tools or an agent for this?",
+   "Propose a design the customer's architects can review",
+   "Draw the data flows and trust boundaries",
+   "Write an ADR for choosing the vector store",
+   "Which model tier should each call use?",
+   "We need a customer-facing solution design",
+   "Update the architecture after the security feedback",
+   "Design the end-to-end request path for the claims assistant",
+   "Document why we rejected a multi-agent design"
+  ],
+  "should_not": [
+   "Run the eval gates",
+   "Write a cover letter",
+   "Fix the CSS on the login page",
+   "Estimate monthly cost",
+   "List the customer's stakeholders",
+   "Write a LinkedIn post",
+   "Convert this CSV to Excel",
+   "Debug this stack trace",
+   "Summarise the meeting",
+   "Translate the docs"
+  ]
+ },
+ "eval-contract": {
+  "should": [
+   "How will we prove the assistant is accurate enough?",
+   "Build a golden set for the extraction task",
+   "Set up evals that fail CI when quality drops",
+   "Define what done means for this pilot",
+   "Calibrate an LLM judge against human labels",
+   "Write the eval contract for the customer to sign",
+   "Should we upgrade the model? Run the gates",
+   "Create a rubric for groundedness",
+   "We changed the prompt, is it still good enough?",
+   "Add adversarial cases to our test set"
+  ],
+  "should_not": [
+   "Write the handover document",
+   "Plan the go-live rollout",
+   "Draft an email to the customer",
+   "Explain what CAP theorem means",
+   "Create a logo",
+   "Set up SSO",
+   "Write a weekly status update",
+   "Clean up git branches",
+   "Install Python 3.12",
+   "Make a slide deck"
+  ]
+ },
+ "threat-model": {
+  "should": [
+   "Threat model the agent before it touches production data",
+   "What are the prompt injection risks here?",
+   "The security team wants a review of our AI assistant",
+   "Could this agent exfiltrate customer data?",
+   "We're adding a tool that can send emails, what could go wrong?",
+   "Review the risks of the MCP servers we installed",
+   "List mitigations for indirect prompt injection",
+   "Prepare for the customer's security review",
+   "Is it safe to give the agent write access to the CRM?",
+   "Assess denial-of-wallet risk for the public chatbot"
+  ],
+  "should_not": [
+   "Calculate cost per request",
+   "Write discovery questions",
+   "Fix the typo in the README",
+   "Write a poem",
+   "Plan a team offsite",
+   "Create a training plan",
+   "Benchmark two embeddings",
+   "Explain recursion",
+   "Resize these images",
+   "Write the API docs"
+  ]
+ },
+ "cost-model": {
+  "should": [
+   "How much will this cost per month?",
+   "Build a business case for the pilot",
+   "Compare cost with and without prompt caching",
+   "What if we route easy requests to a smaller model?",
+   "Estimate tokens per minute at peak",
+   "The CFO wants a cost per resolved ticket",
+   "Is batch processing cheaper for this workload?",
+   "Capacity plan for 50 requests per second",
+   "What happens to cost if volume doubles?",
+   "Compare two vendors on cost for this design"
+  ],
+  "should_not": [
+   "Write the runbook",
+   "Draw an architecture diagram",
+   "Review my Python code style",
+   "Create a golden set",
+   "Write a thank-you note",
+   "List onboarding tasks",
+   "Explain what a hash map is",
+   "Fix the Docker build",
+   "Translate this",
+   "Summarise the article"
+  ]
+ },
+ "deploy-runbook": {
+  "should": [
+   "Write the production runbook for go-live",
+   "Plan the cutover to the customer's environment",
+   "What steps does the customer's admin need to do?",
+   "Plan a staged rollout with rollback",
+   "List the pre-flight checks before release",
+   "We're moving the pilot to production next week",
+   "Create the deployment checklist for the release",
+   "How do we roll back if the new version misbehaves?",
+   "Which secrets and approvals do we need for prod?",
+   "Prepare the change request for deployment"
+  ],
+  "should_not": [
+   "Run discovery",
+   "Write a threat model",
+   "Estimate monthly cost",
+   "Fix the unit test",
+   "Write a blog post",
+   "Design the eval rubric",
+   "Explain Kubernetes",
+   "Summarise feedback",
+   "Draft a job description",
+   "Create a mind map"
+  ]
+ },
+ "customer-handover": {
+  "should": [
+   "Prepare the handover to the customer's team",
+   "We roll off the project next month, what do they need?",
+   "Write the operations guide for when things break",
+   "Create an ownership matrix for the system",
+   "How should they upgrade the model after we leave?",
+   "Plan training for the customer's operators",
+   "Write the acceptance checklist for handover",
+   "Document change procedures for prompts",
+   "The customer's platform team takes over next week",
+   "Close out the engagement properly"
+  ],
+  "should_not": [
+   "Start a new engagement",
+   "Write discovery questions",
+   "Calculate cost",
+   "Fix this bug",
+   "Write a tweet",
+   "Create the golden set",
+   "Explain RAG",
+   "Make a slide",
+   "Draft an NDA",
+   "Rename files"
+  ]
+ },
+ "field-feedback": {
+  "should": [
+   "Write product feedback about this API limitation",
+   "The model keeps ignoring the schema, file it with the vendor",
+   "Turn this deployment blocker into a feature request",
+   "Package the gaps we hit for the product team",
+   "Write up the documentation gap we found",
+   "The rate limits are blocking the customer, report it",
+   "Summarise field feedback from this engagement",
+   "File a model behaviour issue with evidence",
+   "We need a feature the platform doesn't have",
+   "Write feedback without naming the customer"
+  ],
+  "should_not": [
+   "Write the handover",
+   "Plan the rollout",
+   "Design the architecture",
+   "Write unit tests",
+   "Draft a holiday message",
+   "Explain vector databases",
+   "Calculate cost",
+   "Create the threat model",
+   "Write a resume",
+   "Format code"
+  ]
+ },
+ "pattern-harvest": {
+  "should": [
+   "Turn this procedure into a reusable skill",
+   "We did this onboarding three times, make it a skill",
+   "Codify our data-access approval steps for next time",
+   "Create a new agent skill from what we learned",
+   "Write a SKILL.md for this checklist",
+   "Generalise this engagement's runbook into a skill",
+   "Harvest the patterns from this project",
+   "Make a skill for setting up evals in new projects",
+   "Package this repeated workflow for the team",
+   "Write trigger tests for our new skill"
+  ],
+  "should_not": [
+   "Run discovery",
+   "Deploy to production",
+   "Estimate cost",
+   "Fix the API bug",
+   "Write a speech",
+   "Summarise the PDF",
+   "Explain Python decorators",
+   "Plan a sprint",
+   "Translate the email",
+   "Draw a diagram"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "_note": "EXAMPLE ONLY. Every price below is a placeholder, not a real vendor price. Replace with current prices from the vendor's pricing page and record the date and source.",
+  "currency": "USD",
+  "prices_checked_on": "YYYY-MM-DD",
+  "prices_source": "vendor pricing page URL",
+  "prices": {
+    "large-model": {"input_per_m": 3.0, "cached_input_per_m": 0.3, "output_per_m": 15.0, "batch_discount": 0.5},
+    "small-model": {"input_per_m": 0.8, "cached_input_per_m": 0.08, "output_per_m": 4.0, "batch_discount": 0.5}
+  },
+  "scenarios": [
+    {
+      "name": "Baseline: large model, no caching",
+      "requests_per_month": 1500000,
+      "peak_requests_per_s": 50,
+      "success_rate": 0.85,
+      "requests_per_outcome": 6,
+      "fixed_monthly": 2500,
+      "calls": [
+        {"name": "answer", "model": "large-model", "input_tokens": 3000, "output_tokens": 400, "cached_input_share": 0.0}
+      ]
+    },
+    {
+      "name": "Cached instructions",
+      "requests_per_month": 1500000,
+      "peak_requests_per_s": 50,
+      "success_rate": 0.85,
+      "requests_per_outcome": 6,
+      "fixed_monthly": 2500,
+      "calls": [
+        {"name": "answer", "model": "large-model", "input_tokens": 3000, "output_tokens": 400, "cached_input_share": 0.6}
+      ]
+    },
+    {
+      "name": "Cached + routed (60% to small model)",
+      "requests_per_month": 1500000,
+      "peak_requests_per_s": 50,
+      "success_rate": 0.85,
+      "requests_per_outcome": 6,
+      "fixed_monthly": 2500,
+      "calls": [
+        {"name": "router", "model": "small-model", "input_tokens": 600, "output_tokens": 10, "cached_input_share": 0.8},
+        {"name": "answer", "routing": {"small-model": 0.6, "large-model": 0.4}, "input_tokens": 3000, "output_tokens": 400, "cached_input_share": 0.6}
+      ]
+    }
+  ]
+}
