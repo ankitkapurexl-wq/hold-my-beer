@@ -16,5 +16,7 @@ jobs:
         run: python3 scripts/validate_skills.py
       - name: Test bundled scripts
         run: make test
+      - name: Check description collisions
+        run: make collisions
       - name: Build upload zips
         run: make zips

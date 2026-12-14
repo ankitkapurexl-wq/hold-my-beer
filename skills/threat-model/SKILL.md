@@ -1,6 +1,6 @@
 ---
 name: threat-model
-description: Produces a threat model for an LLM application or agent, covering prompt injection, data exfiltration, tool and permission abuse, sensitive data in prompts and logs, supply-chain risk in skills and MCP servers, and denial of wallet, with concrete mitigations and owners. Use before an AI system touches production data or tools, before a customer security review, or when adding new tools, data sources or autonomy.
+description: Builds a design-time threat model for an LLM app or agent – assets, trust boundaries, injection, exfiltration, tool abuse, data in logs – with mitigations and owners. Use before touching production data or tools, or a security review.
 license: MIT
 argument-hint: "[system or change to review]"
 ---

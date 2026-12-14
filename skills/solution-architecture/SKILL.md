@@ -1,6 +1,6 @@
 ---
 name: solution-architecture
-description: Writes a customer-facing solution architecture document for an AI system, covering components, data flows, trust boundaries, model and vendor choice, the pattern choice between plain workflow, retrieval, tools, skills or agents, and architecture decision records. Use after discovery when a design must be proposed, reviewed by a customer's architects or security team, or changed.
+description: Writes the customer-facing architecture for an AI system – pattern choice, components, trust boundaries, data flow and decision records. Use after discovery, or when a design must be proposed, reviewed or changed.
 license: MIT
 argument-hint: "[use case]"
 ---

@@ -1,6 +1,6 @@
 ---
 name: field-feedback
-description: Turns friction found during a customer deployment into structured product feedback for a model or platform vendor, with the user problem, reproducible evidence, business impact, current workaround and a suggested direction, stripped of customer-identifying details. Use when a platform limitation, model behaviour, missing feature or documentation gap blocks or slows a customer, or when preparing a feedback summary at the end of an engagement.
+description: Turns friction found in a deployment into evidence-backed feedback for a product or platform team, stripped of customer details. Use when a model, API or platform gap is blocking or slowing a customer.
 license: MIT
 argument-hint: "[short description of the gap]"
 ---

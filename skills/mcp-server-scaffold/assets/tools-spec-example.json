@@ -1,0 +1,34 @@
+{
+  "_note": "Fictional example for BLUEFIN, an invented online retailer.",
+  "server_name": "bluefin-orders",
+  "description": "Read order status and request return labels for BLUEFIN support agents.",
+  "tools": [
+    {
+      "name": "get_order",
+      "kind": "read",
+      "description": "Look up one order by its order number. Use when a customer mentions an order number. Do not use to search by name or email.",
+      "parameters": {
+        "order_id": {"type": "string", "description": "Order number, e.g. BF-88231", "pattern": "^BF-[0-9]{5}$", "example": "BF-88231", "required": true}
+      }
+    },
+    {
+      "name": "list_recent_orders",
+      "kind": "read",
+      "description": "List a customer's most recent orders by customer ID. Use only after the agent has verified the customer.",
+      "parameters": {
+        "customer_id": {"type": "string", "description": "Internal customer ID", "max_length": 32, "required": true},
+        "limit": {"type": "integer", "description": "How many orders to return", "minimum": 1, "maximum": 20, "default": 5}
+      }
+    },
+    {
+      "name": "create_return_label",
+      "kind": "write",
+      "description": "Create a prepaid return label for items in an order. Use only when the return policy allows it and the person has approved.",
+      "parameters": {
+        "order_id": {"type": "string", "description": "Order number", "pattern": "^BF-[0-9]{5}$", "example": "BF-88231", "required": true},
+        "reason": {"type": "string", "description": "Return reason", "enum": ["damaged", "wrong_item", "not_as_described", "changed_mind"], "required": true},
+        "request_id": {"type": "string", "description": "Client-generated ID so retries do not create duplicate labels", "max_length": 64, "required": true}
+      }
+    }
+  ]
+}

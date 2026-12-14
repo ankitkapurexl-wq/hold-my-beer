@@ -1,6 +1,6 @@
 ---
 name: discovery-interview
-description: Runs a structured technical discovery with a customer or stakeholder, one question at a time, and produces goals, current workflow, constraints, measurable success metrics and an honest verdict on whether AI is the right tool. Use before any design work, when a customer brings a new use case, or when a project has no agreed definition of success.
+description: Runs a structured discovery interview with customer stakeholders and turns it into a problem statement, success metrics, constraints and an honest AI-fit verdict. Use before any design, or when the problem is unclear.
 license: MIT
 argument-hint: "[use case or stakeholder name]"
 ---

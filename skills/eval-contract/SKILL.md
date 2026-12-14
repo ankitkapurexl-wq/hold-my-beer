@@ -1,6 +1,6 @@
 ---
 name: eval-contract
-description: Turns a customer's success metrics into an evaluation contract that defines when an AI system is done, made of a golden set, graders and rubrics, a calibrated model-based judge where needed, and pass/fail gates that run in CI on every prompt, model or retrieval change. Use before building, when a customer asks how quality will be proven, or when a model or prompt change needs a go/no-go decision.
+description: Turns success metrics into an eval contract – graders, calibrated judges and pass/fail gates that run in CI on every change. Use before building, when asked how quality will be proven, or for a go/no-go on a change.
 license: MIT
 argument-hint: "[use case]"
 ---

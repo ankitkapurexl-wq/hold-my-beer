@@ -1,6 +1,6 @@
 ---
 name: pattern-harvest
-description: Converts a repeatable step from a finished engagement into a new, reusable agent skill that follows the Agent Skills format, with a precise description, a lean SKILL.md, templates, trigger tests and behaviour tests, and no customer-specific content. Use after a delivery when the same procedure was done by hand more than once, or when a team wants to codify a deployment pattern.
+description: Turns a solution or procedure repeated across engagements into a reusable, tested skill for this pack, using the authoring checklist. Use after delivery, or when the same thing has been built twice.
 license: MIT
 argument-hint: "[the repeated procedure]"
 ---

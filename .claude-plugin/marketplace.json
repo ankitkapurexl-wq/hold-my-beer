@@ -8,10 +8,10 @@
     {
       "name": "hold-my-beer",
       "source": "./",
-      "description": "Discovery, architecture, eval contracts, threat models, cost models, deployment runbooks, customer handover and field feedback for AI deployments.",
-      "version": "0.1.0",
+      "description": "25 skills for AI deployments: framing, discovery, retrieval and agent design, evals, red-teaming, cost, observability, deployment, adoption and handover.",
+      "version": "0.2.0",
       "license": "MIT",
-      "keywords": ["forward-deployed-engineering", "agent-skills", "evals"]
+      "keywords": ["forward-deployed-engineering", "agent-skills", "evals", "rag", "mcp"]
     }
   ]
 }

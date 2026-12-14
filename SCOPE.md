@@ -7,7 +7,10 @@ Skills for the work around the code in a customer AI deployment:
 - evaluation as the acceptance contract
 - security, privacy and compliance reviews
 - cost and capacity models
-- deployment in customer environments, observability, handover
+- framing: stakeholders, use-case selection and value baselines
+- data readiness, integrations, retrieval, agents and model selection
+- prototypes, golden datasets, red-teaming and adoption
+- deployment in customer environments, observability, handover and executive reporting
 - feedback to product teams and codifying repeatable patterns
 
 ## Out of scope
@@ -15,13 +18,11 @@ Skills for the work around the code in a customer AI deployment:
 - Vendor-specific SDK tutorials: link to the vendor's documentation instead.
 - Anything that stores or requires customer data inside this repository.
 
-## Roadmap (candidate skills)
-- `workflow-mapping`: current-state process maps with baseline metrics
+## Roadmap (candidate skills and features)
+- Orchestration (v0.3 candidate): optional chaining of skills with approval points, added on top without changing the skills
 - `context-design`: system prompts, tool definitions and context strategy
-- `mcp-integration`: hardened MCP servers against enterprise systems (OAuth/SSO, least privilege, audit)
-- `poc-sprint`: time-boxed prototype with a scripted demo path
 - `compliance-checklist`: residency, retention, personal data and vendor terms mapped to the design
-- `observability-setup`: traces, dashboards, alerts and online eval sampling
-- `stakeholder-update`: weekly status and executive summaries from `ENGAGEMENT.md`
+- `stakeholder-update`: weekly status from `ENGAGEMENT.md`
+- Trigger-accuracy benchmark across agents and model sizes
 
-New skills are added when they have been used in real engagements, not before.
+New skills ship as **preview** and become **stable** once they have been used in real engagements and their trigger prompts have been benchmarked.

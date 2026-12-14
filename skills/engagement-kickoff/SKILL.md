@@ -1,12 +1,12 @@
 ---
 name: engagement-kickoff
-description: Starts or resumes a customer AI engagement by creating or loading engagement/ENGAGEMENT.md, the shared state file every hold-my-beer skill reads and updates, then recommends the next skill to run. Use at the start of a new customer engagement, when returning to one after a break, or when unsure what to do next on a deployment.
+description: Opens or resumes a customer AI engagement: creates or loads engagement/ENGAGEMENT.md and names the next skill to run. Use at the start of an engagement, on returning to one, or when unsure what to do next.
 license: MIT
 ---
 
 # Engagement kickoff
 
-The engagement file is the memory of the whole deployment. Every other skill in this pack reads it first and writes back to it. Keep it short, current and free of secrets.
+The engagement file is the memory of the whole deployment. Other skills in this pack read it when it exists and add their results to it, but every skill also works without it. Keep it short, current and free of secrets.
 
 ## Where things live
 
@@ -29,17 +29,34 @@ The engagement file is the memory of the whole deployment. Every other skill in 
 
 ## Routing table
 
-| If the engagement… | Run next |
-|---|---|
-| has no agreed problem statement or success metrics | `discovery-interview` |
-| has metrics but no design | `solution-architecture` |
-| has a design but no definition of "done" | `eval-contract` |
-| will touch production or customer data | `threat-model` |
-| needs a business case, budget or capacity plan | `cost-model` |
-| is ready to move to the customer's environment | `deploy-runbook` |
-| is ending, or ownership is moving to the customer | `customer-handover` |
-| is blocked by a gap in the platform or model | `field-feedback` |
-| has finished and repeated a pattern worth keeping | `pattern-harvest` |
+This is advice for the person, not automation: nothing runs the next skill on its own.
+
+| Phase | If the engagement… | Suggest |
+|---|---|---|
+| Frame | does not know who decides, approves or could block | `stakeholder-map` |
+| Frame | has many candidate use cases and no agreed first one | `use-case-scorecard` |
+| Frame | has a chosen use case but no measurement of today's process | `value-baseline` |
+| Discover | has no agreed problem statement or success metrics | `discovery-interview` |
+| Discover | has data that nobody has looked at yet | `data-readiness-audit` |
+| Discover | touches customer systems whose access is not arranged | `integration-map` |
+| Design | has metrics but no design | `solution-architecture` |
+| Design | must answer from customer documents or data | `retrieval-design` |
+| Design | needs multi-step actions or tool calls | `agent-design` |
+| Design | has not tested which model fits each task | `model-selection` |
+| Build and prove | needs to show feasibility before funding | `prototype-sprint` |
+| Build and prove | needs agent tools for a customer system | `mcp-server-scaffold` |
+| Build and prove | has no labelled cases to evaluate against | `golden-dataset` |
+| Build and prove | has a design but no definition of "done" | `eval-contract` |
+| Build and prove | has a threat model that nobody has tested | `red-team-run` |
+| Ship | will touch production or customer data | `threat-model` |
+| Ship | needs a business case, budget or capacity plan | `cost-model` |
+| Ship | has no tracing, targets or alerts | `observability-setup` |
+| Ship | is ready to move into the customer's environment | `deploy-runbook` |
+| Ship | is about to reach real users | `adoption-plan` |
+| Hand over | is ending, or ownership is moving to the customer | `customer-handover` |
+| Hand over | needs to report results to a sponsor or steering group | `exec-readout` |
+| Hand over | is blocked by a gap in the platform or model | `field-feedback` |
+| Hand over | repeated a pattern worth keeping | `pattern-harvest` |
 
 ## Rules
 

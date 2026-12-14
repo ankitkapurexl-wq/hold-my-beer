@@ -1,6 +1,6 @@
 ---
 name: customer-handover
-description: Prepares the handover of a deployed AI system to the customer's team, producing an ownership matrix, an operations guide covering what breaks and how to fix it, an eval and model-upgrade procedure, a training plan and a list of open items, so the customer can run the system without the delivery team. Use when an engagement is ending, before a team rotates off, or when ownership of a system changes.
+description: Hands an AI system to the customer's team – ownership matrix, operations guide, change procedures, training and acceptance sign-off. Use when an engagement is ending or ownership is moving to the customer.
 license: MIT
 disable-model-invocation: true
 ---

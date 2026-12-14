@@ -1,11 +1,14 @@
-.PHONY: validate zips test clean
+.PHONY: validate zips test collisions clean
 
 validate:
 	python3 scripts/validate_skills.py
 
 test:
-	python3 skills/cost-model/scripts/cost_model.py skills/cost-model/assets/cost-inputs-example.json > /dev/null
 	python3 scripts/selftest.py
+	python3 -m unittest discover -s tests -v
+
+collisions:
+	python3 scripts/check_collisions.py
 
 zips:
 	rm -rf dist && mkdir -p dist

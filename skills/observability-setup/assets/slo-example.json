@@ -1,0 +1,10 @@
+{
+  "_note": "Fictional targets for BLUEFIN. Agree real targets with the system owner.",
+  "latency_p95_ms": 6000,
+  "error_rate_max": 0.02,
+  "cost_per_request_max_usd": 0.02,
+  "cost_per_success_max_usd": 0.05,
+  "tool_failure_rate_max": 0.03,
+  "success_outcomes": ["resolved"],
+  "negative_feedback_rate_max": 0.25
+}

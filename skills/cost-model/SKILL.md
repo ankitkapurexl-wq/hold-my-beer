@@ -1,6 +1,6 @@
 ---
 name: cost-model
-description: Estimates the running cost and capacity needs of an AI system per request and per month, across model tiers and vendors, including prompt caching, batch processing, model routing, retrieval and infrastructure, and checks peak throughput against rate limits, using a bundled offline calculator. Use for business cases, budget approvals, capacity planning, or when comparing design or vendor options.
+description: Models cost per request, per month and per outcome across scenarios – caching, routing, batch – plus peak throughput, with an offline calculator. Use for a business case, a budget or a capacity plan.
 license: MIT
 argument-hint: "[scenario name]"
 ---

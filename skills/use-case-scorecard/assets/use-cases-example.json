@@ -1,0 +1,16 @@
+{
+  "_note": "Fictional example for BLUEFIN, an invented online retailer.",
+  "weights": {"value": 0.35, "feasibility": 0.2, "data_readiness": 0.2, "risk": 0.15, "time_to_value": 0.1},
+  "candidates": [
+    {"id": "UC1", "name": "Agent-assist answers for refund and delivery tickets", "value": 4, "feasibility": 4, "data_readiness": 4, "risk": 2, "time_to_value": 4,
+     "reasons": {"value": "40k tickets/month at 9.5 min", "feasibility": "retrieval with citations", "data_readiness": "policy CMS has an export API", "risk": "human sends every reply", "time_to_value": "pilot in 10 weeks"}},
+    {"id": "UC2", "name": "Automatic refund approval", "value": 5, "feasibility": 3, "data_readiness": 3, "risk": 4, "time_to_value": 2,
+     "reasons": {"value": "removes a manual queue", "feasibility": "rules plus judgement", "data_readiness": "order history is clean, reasons are free text", "risk": "moves money without review", "time_to_value": "needs finance controls"}},
+    {"id": "UC3", "name": "Product description rewriting", "value": 2, "feasibility": 5, "data_readiness": 4, "risk": 1, "time_to_value": 5,
+     "reasons": {"value": "marketing time only", "feasibility": "commodity generation", "data_readiness": "catalogue export exists", "risk": "copywriter reviews", "time_to_value": "days"}},
+    {"id": "UC4", "name": "Supplier contract risk review", "value": 4, "feasibility": 2, "data_readiness": 1, "risk": 3, "time_to_value": 1,
+     "reasons": {"value": "penalty exposure", "feasibility": "long documents, legal nuance", "data_readiness": "contracts in a shared drive, unscanned paper", "risk": "advises legal team", "time_to_value": "digitisation first"}},
+    {"id": "UC5", "name": "Weekly returns-reason summary for ops", "value": 2, "feasibility": 4, "data_readiness": 3, "risk": 1, "time_to_value": 4,
+     "reasons": {"value": "saves an analyst half a day", "feasibility": "classification and summary", "data_readiness": "reasons are free text", "risk": "internal report", "time_to_value": "one month"}}
+  ]
+}

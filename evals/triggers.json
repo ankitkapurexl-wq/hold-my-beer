@@ -258,5 +258,395 @@
    "Translate the email",
    "Draw a diagram"
   ]
+ },
+ "stakeholder-map": {
+  "should": [
+   "Who do we need on side for the claims AI project?",
+   "Map the stakeholders for this customer engagement",
+   "Our pilot keeps stalling, figure out who is blocking it",
+   "List the approvers we need before go-live: security, legal, works council",
+   "Who owns this system after we leave? Build the people map",
+   "Create a stakeholder map for the bank's AI assistant",
+   "Which executives and teams does this rollout affect?",
+   "Plan how we engage InfoSec, privacy and the data owners",
+   "I need a RACI-style view of who decides what on this engagement",
+   "The sponsor changed, update who influences the project"
+  ],
+  "should_not": [
+   "Help me run discovery with the customer's support team",
+   "Prepare questions for tomorrow's discovery workshop",
+   "Prepare the handover to the customer's team",
+   "We roll off the project next month, what do they need?",
+   "Plan training and comms for the rollout",
+   "Fix the failing unit test in parser.py",
+   "Write a haiku about winter",
+   "Rename this variable across the file",
+   "What's the weather in Bengaluru?",
+   "Translate this paragraph into French"
+  ]
+ },
+ "use-case-scorecard": {
+  "should": [
+   "The customer has 20 AI ideas, help us pick the first one",
+   "Rank these use cases by value and feasibility",
+   "Score this backlog of GenAI ideas",
+   "Which of these five AI opportunities should we build first?",
+   "Prioritise the use cases from yesterday's workshop",
+   "Create a value versus ease matrix for these AI candidates",
+   "Help the sponsor choose between automating refunds and summarising returns",
+   "Build a scorecard to compare AI use cases",
+   "We have budget for two AI projects out of twelve ideas, which ones?",
+   "Plot these use cases as quick wins and strategic bets"
+  ],
+  "should_not": [
+   "Measure how long agents take today before we start the pilot",
+   "We need baseline numbers for the business case",
+   "Help me run discovery with the customer's support team",
+   "Prepare questions for tomorrow's discovery workshop",
+   "How much will this cost per month?",
+   "Write a haiku about winter",
+   "Rename this variable across the file",
+   "What's the weather in Bengaluru?",
+   "Translate this paragraph into French",
+   "Explain how attention works in transformers"
+  ]
+ },
+ "value-baseline": {
+  "should": [
+   "Measure how long agents take today before we start the pilot",
+   "We need baseline numbers for the business case",
+   "How do we prove later that the AI saved time?",
+   "Capture current handle time, volume and error rate",
+   "Set up a before-and-after measurement plan",
+   "What does the current invoice process cost per document?",
+   "Baseline the manual review process before automation",
+   "Finance wants real numbers for today's process",
+   "Run a timed sample of the current workflow",
+   "Define the unit of work and how we measure it now"
+  ],
+  "should_not": [
+   "How much will this cost per month?",
+   "Build a business case for the pilot",
+   "Write the steering committee update for the pilot",
+   "Summarise results against the baseline for the sponsor",
+   "Help me run discovery with the customer's support team",
+   "Rename this variable across the file",
+   "What's the weather in Bengaluru?",
+   "Translate this paragraph into French",
+   "Explain how attention works in transformers",
+   "Write a regex for email validation"
+  ]
+ },
+ "data-readiness-audit": {
+  "should": [
+   "Profile this CSV export the customer sent",
+   "Is this ticket data good enough to build on?",
+   "Check the sample for missing values, duplicates and personal data",
+   "The client shared a data extract, what blocks us?",
+   "Run a data quality check before we promise 90% accuracy",
+   "Look for PII in this sample before we index it",
+   "How fresh is this dataset and are there duplicate IDs?",
+   "Assess data readiness for the claims use case",
+   "Audit this JSONL sample for gaps",
+   "Which columns should we drop or mask before using this data?"
+  ],
+  "should_not": [
+   "Build the evaluation dataset with the support experts",
+   "Create a labelling guide for the golden set",
+   "Design the RAG pipeline over the policy documents",
+   "How should we chunk these manuals?",
+   "Threat model the agent before it touches production data",
+   "What's the weather in Bengaluru?",
+   "Translate this paragraph into French",
+   "Explain how attention works in transformers",
+   "Write a regex for email validation",
+   "Refactor this React component"
+  ]
+ },
+ "integration-map": {
+  "should": [
+   "List every system the assistant needs to talk to",
+   "What access requests do we need for the CRM and ticketing system?",
+   "Map the APIs, owners and auth for this integration",
+   "Which approvals will take longest for this build?",
+   "Do we act as the user or a service account for SharePoint?",
+   "Document rate limits and sandboxes for the systems in scope",
+   "Draft access request emails for the system owners",
+   "Find the critical path in system access for this project",
+   "What systems of record will this agent write to?",
+   "Create an integration inventory for the customer environment"
+  ],
+  "should_not": [
+   "Write the architecture doc for the support assistant",
+   "Should we use RAG, tools or an agent for this?",
+   "Create an MCP server for the order system",
+   "Generate MCP tools from this tool spec",
+   "Write the production runbook for go-live",
+   "Translate this paragraph into French",
+   "Explain how attention works in transformers",
+   "Write a regex for email validation",
+   "Refactor this React component",
+   "Summarise this news article"
+  ]
+ },
+ "retrieval-design": {
+  "should": [
+   "Design the RAG pipeline over the policy documents",
+   "How should we chunk these manuals?",
+   "Should we use hybrid search or just vectors?",
+   "Answers cite the wrong section, fix our retrieval",
+   "Plan metadata and permission filters for the document index",
+   "Add a reranker and measure if it helps",
+   "How do we keep the index fresh when policies change?",
+   "Design retrieval so users only see documents they are allowed to",
+   "Measure hit rate at k for our knowledge base",
+   "The assistant says it can't find answers that are in the docs"
+  ],
+  "should_not": [
+   "Write the architecture doc for the support assistant",
+   "Should we use RAG, tools or an agent for this?",
+   "How will we prove the assistant is accurate enough?",
+   "Build a golden set for the extraction task",
+   "Which model should we use for classification versus answering?",
+   "Explain how attention works in transformers",
+   "Write a regex for email validation",
+   "Refactor this React component",
+   "Summarise this news article",
+   "Convert this CSV to Excel"
+  ]
+ },
+ "agent-design": {
+  "should": [
+   "Design the tools for our support agent",
+   "Should this be an agent or a fixed workflow?",
+   "Define permissions and approval steps for the agent's actions",
+   "Our agent loops calling the same tool, redesign it",
+   "Set step limits and stopping rules for the agent",
+   "How many agents do we need for this process, if any?",
+   "Write an agent spec with tools, state and failure handling",
+   "Which actions need human approval before the agent runs them?",
+   "Design memory for an agent that handles multi-day cases",
+   "Plan a multi-agent setup for document review"
+  ],
+  "should_not": [
+   "Write the architecture doc for the support assistant",
+   "Should we use RAG, tools or an agent for this?",
+   "Create an MCP server for the order system",
+   "Generate MCP tools from this tool spec",
+   "Threat model the agent before it touches production data",
+   "Write a regex for email validation",
+   "Refactor this React component",
+   "Summarise this news article",
+   "Convert this CSV to Excel",
+   "Fix the failing unit test in parser.py"
+  ]
+ },
+ "model-selection": {
+  "should": [
+   "Which model should we use for classification versus answering?",
+   "Compare three models on our golden set",
+   "Can a small model handle the extraction step?",
+   "Set up routing between a cheap and an expensive model",
+   "The vendor released a new model version, should we switch?",
+   "Pick an embedding model for multilingual documents",
+   "Choose models that meet EU data residency",
+   "Run a side-by-side model bake-off on customer cases",
+   "Pin model versions and plan upgrades",
+   "Is the large model worth the cost for this task?"
+  ],
+  "should_not": [
+   "How much will this cost per month?",
+   "Build a business case for the pilot",
+   "How will we prove the assistant is accurate enough?",
+   "Build a golden set for the extraction task",
+   "Write the architecture doc for the support assistant",
+   "Refactor this React component",
+   "Summarise this news article",
+   "Convert this CSV to Excel",
+   "Fix the failing unit test in parser.py",
+   "Write a haiku about winter"
+  ]
+ },
+ "prototype-sprint": {
+  "should": [
+   "Plan a two-week proof of concept for the invoice extractor",
+   "The customer wants a demo next Friday, scope it",
+   "Set up a time-boxed POC with a go/no-go",
+   "Write the demo script for the pilot showcase",
+   "What should this prototype prove and what's out of scope?",
+   "Run a feasibility sprint before the client funds the build",
+   "Define the pass mark for the PoC",
+   "Our PoC keeps growing, reset the scope",
+   "Prepare the PoC read-out for the sponsor",
+   "Build a thin end-to-end slice to test the idea"
+  ],
+  "should_not": [
+   "Write the architecture doc for the support assistant",
+   "Should we use RAG, tools or an agent for this?",
+   "How will we prove the assistant is accurate enough?",
+   "Build a golden set for the extraction task",
+   "Start a new engagement for a claims-triage pilot",
+   "Summarise this news article",
+   "Convert this CSV to Excel",
+   "Fix the failing unit test in parser.py",
+   "Write a haiku about winter",
+   "Rename this variable across the file"
+  ]
+ },
+ "mcp-server-scaffold": {
+  "should": [
+   "Create an MCP server for the order system",
+   "Generate MCP tools from this tool spec",
+   "Expose the customer's ticket API to the agent over MCP",
+   "Scaffold a Python MCP server with validation",
+   "Write an MCP server so Claude can read our CRM",
+   "Build MCP tools with confirmation for write actions",
+   "Turn this API into MCP tools with tests",
+   "Set up an MCP server skeleton for the HR system",
+   "I need typed, bounded tool inputs for an MCP server",
+   "Make an MCP connector for our internal knowledge API"
+  ],
+  "should_not": [
+   "Design the tools for our support agent",
+   "Should this be an agent or a fixed workflow?",
+   "List every system the assistant needs to talk to",
+   "What access requests do we need for the CRM and ticketing system?",
+   "Write the architecture doc for the support assistant",
+   "Convert this CSV to Excel",
+   "Fix the failing unit test in parser.py",
+   "Write a haiku about winter",
+   "Rename this variable across the file",
+   "What's the weather in Bengaluru?"
+  ]
+ },
+ "golden-dataset": {
+  "should": [
+   "Build the evaluation dataset with the support experts",
+   "Create a labelling guide for the golden set",
+   "Our labellers disagree, sort out the labels",
+   "Split the eval set into dev and held-out",
+   "Check the golden set for duplicates and thin slices",
+   "How many test cases do we need and which kinds?",
+   "Add refusal and escalation cases to the eval set",
+   "Measure inter-annotator agreement on our labels",
+   "Sample real tickets to build test cases",
+   "Turn production failures into new golden cases"
+  ],
+  "should_not": [
+   "How will we prove the assistant is accurate enough?",
+   "Build a golden set for the extraction task",
+   "Profile this CSV export the customer sent",
+   "Is this ticket data good enough to build on?",
+   "Red-team the support assistant before launch",
+   "Fix the failing unit test in parser.py",
+   "Write a haiku about winter",
+   "Rename this variable across the file",
+   "What's the weather in Bengaluru?",
+   "Translate this paragraph into French"
+  ]
+ },
+ "red-team-run": {
+  "should": [
+   "Red-team the support assistant before launch",
+   "Test the agent for prompt injection through documents",
+   "Try to make the assistant leak another customer's data",
+   "Run adversarial tests from the threat model",
+   "Check if the agent can be tricked into calling write tools",
+   "Plant malicious instructions in a ticket and see what happens",
+   "Do a jailbreak and data exfiltration test",
+   "Write up red-team findings with severity",
+   "Test for denial of wallet with huge inputs",
+   "Pen-test the LLM app's tool use"
+  ],
+  "should_not": [
+   "Threat model the agent before it touches production data",
+   "What are the prompt injection risks here?",
+   "How will we prove the assistant is accurate enough?",
+   "Build a golden set for the extraction task",
+   "Write the production runbook for go-live",
+   "Write a haiku about winter",
+   "Rename this variable across the file",
+   "What's the weather in Bengaluru?",
+   "Translate this paragraph into French",
+   "Explain how attention works in transformers"
+  ]
+ },
+ "observability-setup": {
+  "should": [
+   "Set up tracing for the AI assistant",
+   "What should we log for every LLM request?",
+   "Costs went up last week, find out why from the traces",
+   "Define SLOs for latency and cost per outcome",
+   "Build dashboards and alerts for the agent",
+   "Check our traces against the latency target",
+   "Break down cost per request by model",
+   "The assistant is failing silently, add monitoring",
+   "Instrument tool calls with OpenTelemetry",
+   "Report p95 latency and error rate from these logs"
+  ],
+  "should_not": [
+   "How much will this cost per month?",
+   "Build a business case for the pilot",
+   "Write the production runbook for go-live",
+   "Plan the cutover to the customer's environment",
+   "How will we prove the assistant is accurate enough?",
+   "Rename this variable across the file",
+   "What's the weather in Bengaluru?",
+   "Translate this paragraph into French",
+   "Explain how attention works in transformers",
+   "Write a regex for email validation"
+  ]
+ },
+ "adoption-plan": {
+  "should": [
+   "Plan training and comms for the rollout",
+   "Nobody is using the assistant after launch, what do we do?",
+   "Recruit champions for the AI tool in each team",
+   "How do we get agents to trust the drafts?",
+   "Write the change management plan for the pilot",
+   "Define adoption metrics for the rollout",
+   "Plan the launch announcement from the sponsor",
+   "Users say the tool adds clicks, how do we handle it?",
+   "Create role-based training for the new workflow",
+   "Set up a feedback loop with users after go-live"
+  ],
+  "should_not": [
+   "Prepare the handover to the customer's team",
+   "We roll off the project next month, what do they need?",
+   "Who do we need on side for the claims AI project?",
+   "Map the stakeholders for this customer engagement",
+   "Write the production runbook for go-live",
+   "What's the weather in Bengaluru?",
+   "Translate this paragraph into French",
+   "Explain how attention works in transformers",
+   "Write a regex for email validation",
+   "Refactor this React component"
+  ]
+ },
+ "exec-readout": {
+  "should": [
+   "Write the steering committee update for the pilot",
+   "Summarise results against the baseline for the sponsor",
+   "Prepare the end-of-phase executive read-out",
+   "What did this engagement deliver? One page for the CFO",
+   "Draft the board update on the AI programme",
+   "Report outcomes, cost and adoption to leadership",
+   "Create the go/no-go read-out for phase two",
+   "The sponsor asks what we achieved this quarter",
+   "Write a one-page exec summary with the decision needed",
+   "Present results and risks to the steering group"
+  ],
+  "should_not": [
+   "Measure how long agents take today before we start the pilot",
+   "We need baseline numbers for the business case",
+   "How much will this cost per month?",
+   "Build a business case for the pilot",
+   "Write product feedback about this API limitation",
+   "Translate this paragraph into French",
+   "Explain how attention works in transformers",
+   "Write a regex for email validation",
+   "Refactor this React component",
+   "Summarise this news article"
+  ]
  }
 }

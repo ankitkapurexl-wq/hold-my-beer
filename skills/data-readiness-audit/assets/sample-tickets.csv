@@ -1,0 +1,12 @@
+ticket_id,created_at,channel,language,category,subject,body,customer_email,resolution_minutes,outcome
+T-1001,2026-10-01,email,en,refund,Refund for order,Hi I returned my jacket two weeks ago and still no refund. Order BF-88231.,ana.r@example.com,11,resolved
+T-1002,2026-10-01,chat,en,delivery,Where is my parcel,My parcel was due yesterday. Tracking has not moved.,,7,resolved
+T-1003,2026-10-02,email,de,refund,Rückerstattung,Ich habe die Schuhe zurückgeschickt. Wann bekomme ich mein Geld?,k.weber@example.com,14,resolved
+T-1004,2026-10-02,email,en,refund,Refund for order,Refund please,,,escalated
+T-1005,2026-10-03,phone,en,delivery,Missing item,One item missing from my order. Call me on +44 7700 900123.,,9,resolved
+T-1005,2026-10-03,phone,en,delivery,Missing item,One item missing from my order. Call me on +44 7700 900123.,,9,resolved
+T-1006,2026-10-04,email,en,payment,Charged twice,I was charged twice on card ending 4242 4242 4242 4242 for one order.,sam.t@example.com,22,escalated
+T-1007,2026-10-05,chat,fr,delivery,Livraison,Ma commande n'est pas arrivée.,,6,resolved
+T-1008,2026-10-05,email,en,refund,,Can I get a refund after 40 days?,lee.c@example.com,8,resolved
+T-1009,2026-10-06,chat,en,other,Hello,hi,,2,closed_no_action
+T-1010,2026-10-07,email,en,refund,Refund for sale item,Bought in the sale. Is it refundable?,mo.k@example.com,10,resolved

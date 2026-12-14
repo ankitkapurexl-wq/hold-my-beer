@@ -1,6 +1,6 @@
 # Engagement: <code name>
 
-> Shared state for this deployment. Read by every hold-my-beer skill. No secrets, no personal data, no raw customer records.
+> Shared notes for this deployment. hold-my-beer skills read it when it exists. No secrets, no personal data, no raw customer records.
 
 ## Snapshot
 - Phase: discovery | design | build | hardening | deploy | handover | closed

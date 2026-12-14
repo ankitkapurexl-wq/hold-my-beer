@@ -4,38 +4,60 @@
 
 A forward deployed engineer is two jobs in one person: the engineer who builds inside the customer's systems, and the strategist who owns the customer's problem, stakeholders and adoption. Most popular skill packs cover the first half (planning, test-driven development, code review). `hold-my-beer` covers the whole engagement:
 
-discovery → architecture → eval contract → threat model → cost model → deployment → handover → product feedback
+frame → discover → design → build and prove → ship → hand over
 
 It works with any agent that supports the open [Agent Skills](https://agentskills.io) format, including Claude Code, OpenAI Codex, GitHub Copilot and Gemini CLI.
 
 ## How it works
 
-Every skill reads and updates one shared file in the customer's repository: `engagement/ENGAGEMENT.md`. It holds the problem, success metrics, stakeholders, constraints, decisions, risks and eval status, so each step builds on the last and nothing lives only in someone's head. Engagement artifacts always stay in the customer's repository or a private workspace, never in this pack.
+Twenty-five independent skills, grouped by the phase of an engagement. Each skill is a self-contained folder: install one or all of them. There is no orchestration engine – nothing runs a skill on its own, and nothing chains skills automatically. Each skill ends by suggesting what to run next, and `engagement-kickoff` keeps a table of those suggestions.
+
+Skills share context through one optional file in the customer's repository, `engagement/ENGAGEMENT.md`: the problem, success metrics, stakeholders, constraints, decisions, risks and eval status. When it exists, skills read it and add their results; when it does not, they still work. Engagement artifacts always stay in the customer's repository or a private workspace, never in this pack.
 
 ```
-engagement-kickoff ─▶ discovery-interview ─▶ solution-architecture ─▶ eval-contract
-                                                                          │
-   field-feedback ◀─ customer-handover ◀─ deploy-runbook ◀─ cost-model ◀─ threat-model
-         │
-         └─▶ pattern-harvest (turn what you learned into a new skill)
+1 Frame       engagement-kickoff · stakeholder-map · use-case-scorecard · value-baseline
+2 Discover    discovery-interview · data-readiness-audit · integration-map
+3 Design      solution-architecture · retrieval-design · agent-design · model-selection
+4 Build+prove prototype-sprint · mcp-server-scaffold · golden-dataset · eval-contract · red-team-run
+5 Ship        threat-model · cost-model · observability-setup · deploy-runbook · adoption-plan
+6 Hand over   customer-handover · exec-readout · field-feedback · pattern-harvest
 ```
 
 ## Skills
 
-| Skill | What it does | Use when |
-|---|---|---|
-| `engagement-kickoff` | Creates or resumes `ENGAGEMENT.md` and routes to the next skill | Starting or resuming an engagement |
-| `discovery-interview` | Structured discovery: workflow, baseline, success metric, data, constraints, and an honest "is AI the right tool?" verdict | Before any design work |
-| `solution-architecture` | Customer-facing architecture doc with trust boundaries, pattern choice (workflow, RAG, tools, skills, agents), model choice and ADRs | Proposing or changing a design |
-| `eval-contract` | Golden set, graders, calibrated judges and CI gates that define "done"; includes an offline gate script | Before building; before any prompt or model change |
-| `threat-model` | Threat model for LLM apps and agents: injection, exfiltration, tool abuse, data in logs, supply chain, denial of wallet | Before touching production data or tools |
-| `cost-model` | Cost per request, per month and per outcome across scenarios, plus peak throughput; includes an offline calculator | Business cases, budgets, capacity planning |
-| `deploy-runbook` | Production runbook with customer-only steps, pre-flight checks, staged rollout and rollback | Moving into the customer's production environment |
-| `customer-handover` | Ownership matrix, operations guide, change procedures, training and acceptance | Ending an engagement or changing owners |
-| `field-feedback` | Turns deployment friction into evidence-backed product feedback, stripped of customer details | A platform gap blocks the customer |
-| `pattern-harvest` | Turns a repeated procedure into a new, tested skill | After delivery |
+Status: **stable** skills shipped in 0.1.0; **preview** skills are new in 0.2.0 and welcome field feedback.
+
+| Phase | Skill | What it produces | Script | Status |
+|---|---|---|---|---|
+| Frame | `engagement-kickoff` | `ENGAGEMENT.md` and a suggested next skill | | stable |
+| Frame | `stakeholder-map` | Who decides, approves or can block, and what each needs | | preview |
+| Frame | `use-case-scorecard` | Ranked use cases in quick-win / strategic-bet quadrants | `score_use_cases.py` | preview |
+| Frame | `value-baseline` | Today's volume, effort, errors and cost, with an after-launch plan | | preview |
+| Discover | `discovery-interview` | Problem statement, success metrics and an honest AI-fit verdict | | stable |
+| Discover | `data-readiness-audit` | Data profile, blockers and what to mask | `profile_data.py` | preview |
+| Discover | `integration-map` | Systems, identity, owners, lead times and access requests | | preview |
+| Design | `solution-architecture` | Architecture doc, trust boundaries and decision records | | stable |
+| Design | `retrieval-design` | Chunking, metadata, hybrid search, permissions and retrieval evals | | preview |
+| Design | `agent-design` | Autonomy level, tool contracts, approvals, limits and failure handling | | preview |
+| Design | `model-selection` | Model per task from side-by-side tests, routing and pinned versions | | preview |
+| Build and prove | `prototype-sprint` | One question, a time box, a demo script and a go/no-go | | preview |
+| Build and prove | `mcp-server-scaffold` | A validated MCP server skeleton with tests | `scaffold_mcp.py` | preview |
+| Build and prove | `golden-dataset` | Labelled cases, labelling guide, agreement and a fixed held-out split | `golden_check.py` | preview |
+| Build and prove | `eval-contract` | Graders, calibrated judges and CI gates that define "done" | `eval_gate.py` | stable |
+| Build and prove | `red-team-run` | Attack cases, findings with severity, fixes and re-tests | | preview |
+| Ship | `threat-model` | LLM-specific threats with mitigations and owners | | stable |
+| Ship | `cost-model` | Cost per request, month and outcome, plus peak load | `cost_model.py` | stable |
+| Ship | `observability-setup` | Trace schema, targets, dashboards and alerts | `trace_report.py` | preview |
+| Ship | `deploy-runbook` | Customer-only steps, staged rollout, rollback and incident response | | stable |
+| Ship | `adoption-plan` | Training, communication, champions and adoption metrics | | preview |
+| Hand over | `customer-handover` | Ownership matrix, operations guide and acceptance | | stable |
+| Hand over | `exec-readout` | One-page results against baseline, with the decision needed | | preview |
+| Hand over | `field-feedback` | Evidence-backed product feedback, stripped of customer details | | stable |
+| Hand over | `pattern-harvest` | A new, tested skill from a repeated procedure | | stable |
 
 `deploy-runbook` and `customer-handover` run only when you call them, because they produce artifacts that drive real-world actions.
+
+See [`examples/bluefin/`](examples/bluefin/README.md) for one fictional engagement taken through all 25 skills, with real output from every script.
 
 ## Install
 
@@ -76,6 +98,16 @@ It runs `engagement-kickoff`, creates `engagement/ENGAGEMENT.md` and tells you t
 - Not a coding methodology. For planning, test-driven development and code review, pair it with packs such as [mattpocock/skills](https://github.com/mattpocock/skills) or [obra/superpowers](https://github.com/obra/superpowers).
 - Not tied to one model vendor. Vendor-specific details belong in your engagement files, not in the skills.
 - Not a place for customer data. Nothing customer-specific is ever written into this pack.
+
+## Testing
+
+```
+make validate     # format rules for every skill and the manifests
+make test         # unit tests for every bundled script
+make collisions   # flags skills whose descriptions overlap too much
+```
+
+What these checks cover: every skill's format, every script's behaviour, and how distinct the descriptions are. What they do not cover yet: **trigger accuracy has not been benchmarked** – how reliably an agent picks the right skill for a real request. `evals/triggers.json` holds 10 should-trigger and 10 should-not-trigger prompts per skill for anyone who wants to run that benchmark; see [`evals/README.md`](evals/README.md).
 
 ## Security
 
