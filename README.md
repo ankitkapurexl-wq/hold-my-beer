@@ -41,19 +41,19 @@ engagement-kickoff ─▶ discovery-interview ─▶ solution-architecture ─�
 
 **Claude Code (plugin)**
 ```
-/plugin marketplace add YOUR_GITHUB_USER/hold-my-beer
+/plugin marketplace add ankitkapurexl-wq/hold-my-beer
 /plugin install hold-my-beer@hold-my-beer
 ```
 Skills then appear as `/hold-my-beer:engagement-kickoff` and so on.
 
 **Any agent, via the skills installer**
 ```
-npx skills@latest add YOUR_GITHUB_USER/hold-my-beer
+npx skills@latest add ankitkapurexl-wq/hold-my-beer
 ```
 
 **Manual (any agent)**
 ```
-git clone https://github.com/YOUR_GITHUB_USER/hold-my-beer
+git clone https://github.com/ankitkapurexl-wq/hold-my-beer
 ./hold-my-beer/scripts/install.sh            # copies skills into ./.claude/skills and ./.agents/skills
 ./hold-my-beer/scripts/install.sh --user     # or into ~/.claude/skills and ~/.agents/skills
 ```
